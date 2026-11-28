@@ -88,7 +88,7 @@ def executar_hub_testes():
     # CT-06 e CT-07: Formulário de Contato (Agrupados na mesma função)
     # Requisito A3: Testar sem e com caracteres especiais (ç, ã, etc.)
     # -----------------------------------------------------------------
-    print("\n>>> [Executando] CT-06: Formulário de Contato (Sem Caracteres Especiais)")
+    print("\n>>> [Executando] CT-06: Formulário de Contato (Sem Caracteres Especiais)") #Testar ferramenta em si, o formulario de contato.
     try:
         ct_contato.test_enviar_formulario_contato(
             caso_teste="CT-06",
@@ -99,7 +99,7 @@ def executar_hub_testes():
     except Exception as e:
         print(f"[Falha no CT-06]: {e}")
 
-    print("\n>>> [Executando] CT-07: Formulário de Contato (Com Caracteres Especiais)")
+    print("\n>>> [Executando] CT-07: Formulário de Contato (Com Caracteres Especiais)") #Testar a funcionalidade de recebimento de caracteres especiais.
     try:
         ct_contato.test_enviar_formulario_contato(
             caso_teste="CT-07",

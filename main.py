@@ -10,7 +10,7 @@ import sys
 # =====================================================================
 try:
     import tests.test_ct01_categorias as ct01
-    import tests.test_ct04_validar_carrinho as ct02
+    import tests.test_ct02_detalhes_produto as ct02
     import tests.test_ct03_adicionar_carrinho as ct03
     import tests.test_ct04_validar_carrinho as ct04
     import tests.test_ct05_excluir_item_carrinho as ct05

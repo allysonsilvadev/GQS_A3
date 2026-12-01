@@ -13,7 +13,7 @@ try:
     import tests.test_ct04_validar_carrinho as ct02
     import tests.test_ct03_adicionar_carrinho as ct03
     import tests.test_ct04_validar_carrinho as ct04
-    import tests.test_ct08_cadastro_existente as ct05
+    import tests.test_ct05_excluir_item_carrinho as ct05
     import tests.test_ct06_ct07_contato as ct_contato  # Mesma função para CT-06 e CT-07
     import tests.test_ct08_cadastro_existente as ct08
     import tests.test_ct09_login_invalido as ct09
